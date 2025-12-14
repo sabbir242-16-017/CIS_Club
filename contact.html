@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - DIU CIS Club</title>
+  <link rel="icon" href="asset/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <style>$teal:#00b4cf;
+$white:#ffffff;
+
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,800');
+
+* {
+  box-sizing:border-box;
+  margin:0;
+}
+
+body {
+	background: linear-gradient(90deg, #BE8CEF 0%, rgba(61, 46, 232, 0.83) 100%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	font-family: 'Montserrat', sans-serif;
+  font-size:10px;
+	height: 100vh;
+	margin: -20px 0 50px;
+}
+
+.container {
+	background-color: $white;
+	border-radius: 5px;
+  	box-shadow: 0 14px 28px rgba(0,0,0,0.25), 
+			0 10px 10px rgba(0,0,0,0.22);
+	position: relative;
+	overflow: hidden;
+	width: 768px;
+	max-width: 100%;
+	min-height: 480px;
+  min-width:370px;
+}
+
+h2 {
+  font-size:2rem;
+  margin-bottom:1rem;
+}
+.form-container {
+  display:flex;
+}
+
+.left-container {
+  flex:1;
+  height:480px;
+  background-color:$teal;
+}
+.right-container {
+  display:flex;
+  flex:1;
+  height:460px;
+  background-color: $white;
+  justify-content:center;
+  align-items:center;
+}
+
+.left-container {
+  display:flex;
+  flex:1;
+  height:480px;
+  justify-content:center;
+  align-items:center;
+    color:$white;
+}
+
+.left-container p {
+  font-size:0.9rem;
+}
+
+.right-inner-container {
+  width:70%;
+  height:80%;
+  text-align:center;
+}
+
+.left-inner-container {
+  height:50%;
+  width:80%;
+  text-align:center;
+  line-height:22px;
+}
+
+input, textarea {
+	background-color: #eee;
+	border: none;
+	padding: 12px 15px;
+	margin: 8px 0;
+	width: 100%;
+  font-size:0.8rem;
+}
+
+input:focus, textarea:focus{
+  outline:1px solid $teal;
+}
+
+button {
+	border-radius: 20px;
+	border: 1px solid #00b4cf;
+	background-color: #00b4cf;
+	color: #FFFFFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 12px 45px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	transition: transform 80ms ease-in;
+  cursor:pointer;
+}
+
+button:hover {
+  opacity:0.7;
+}
+@media only screen and (max-width: 600px) {
+  .left-container{
+    display: none;
+  }
+  .lg-view {
+    display:none;  
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  .sm-view {
+    display:none;  
+  }
+}
+
+form p {
+  text-align:left;
+}</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar fixed w-full z-50 bg-main-color">
+    <div class="flex-1 flex items-center">
+      <a href="index.html" class="p-1.5 bg-gray-300 rounded-xl flex items-center">
+        <img src="asset/asset/icons/DIU-Logo.png" alt="DIU Logo" class="mx-auto max-w-24">
+      </a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal text-white">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+        <li><a href="joinForm.html" class="font-bold bg-gray-800 px-3 py-2 rounded hover:bg-gray-500">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- Contact -->
+<main class="min-h-screen py-36 bg-gradient-to-br from-gray-50 to-blue-50">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-16 text-center" data-aos="fade-down">
+      Contact Us
+    </h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+      <div class="container">
+  <div class="form-container">
+    <div class="left-container">
+      <div class="left-inner-container">
+      <h2>Let's Chat</h2>
+      <p>Whether you have a question, want to start a project or            simply want to connect.</p>
+        <br>
+        <p>Feel free to send me a message in the contact form</p>
+    </div>
+      </div>
+    <div class="right-container">
+      <div class="right-inner-container">
+        <form action="#">
+			<h2 class="lg-view">Contact</h2>
+      <h2 class="sm-view">Let's Chat</h2>
+           <p>* Required</p>
+			<div class="social-container">
+				<a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+				<a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
+				<a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+			</div>
+          <input type="text" placeholder="Name *"  />
+      <input type="email" placeholder="Email *" />
+			<input type="text" placeholder="Company" />
+			<input type="phone" placeholder="Phone" />
+          <textarea rows="4" placeholder="Message"></textarea>
+			<button>Submit</button>
+		</form>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <div data-aos="fade-left" class="space-y-4">
+        <h2 class="text-2xl font-bold mb-4">Our Address</h2>
+
+        <p><i class="fa fa-location-dot mr-3"></i> Daffodil International University, Ashulia</p>
+
+        <p><i class="fa fa-envelope mr-3"></i>
+          <a href="mailto:cisclub@diu.edu.bd" class="hover:underline">
+            cisclub@diu.edu.bd
+          </a>
+        </p>
+
+        <p><i class="fa fa-phone mr-3"></i>
+          <a href="tel:+8801234567890" class="hover:underline">
+            +880 1234-567890
+          </a>
+        </p>
+
+        <h2 class="text-2xl font-bold mt-8">Follow Us</h2>
+
+        <div class="flex gap-4 text-3xl">
+          <i class="fab fa-facebook hover:text-blue-600 transition cursor-pointer"></i>
+          <i class="fab fa-instagram hover:text-pink-600 transition cursor-pointer"></i>
+          <i class="fab fa-youtube hover:text-red-600 transition cursor-pointer"></i>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-main-color text-white py-10">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-8">
+    <div class="flex-1 text-center md:text-left">
+      <h3 class="font-bold mb-2">Quick Links</h3>
+      <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-4">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="events.html" class="hover:underline">Events</a>
+        <a href="about.html" class="hover:underline">About</a>
+        <a href="contact.html" class="hover:underline">Contact</a>
+        <a href="gallery.html" class="hover:underline">Gallery</a>
+        <li><a href="committee.html">Present Committee</a></li></li>
+      </div>
+    </div>
+    <div class="flex-1 text-center md:text-right">
+      <h3 class="font-bold mb-2">Contact</h3>
+      <p>Email: <a href="mailto:cisclub@diu.edu.bd" class="hover:underline">cisclub@diu.edu.bd</a></p>
+      <p>Phone: <a href="tel:+8801234567890" class="hover:underline">+880 1234-567890</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="app.js"></script>
+<script>AOS.init({ duration: 1200 });</script>
+
+</body>
+</html>
